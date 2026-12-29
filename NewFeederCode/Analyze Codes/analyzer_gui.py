@@ -1,5 +1,6 @@
 import sys
 import os
+import subprocess
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
     QGridLayout, QGroupBox, QPushButton, QLineEdit, QFileDialog,
@@ -268,9 +269,11 @@ class AnalyzerGUI(QMainWindow):
         tab_video = QWidget()
         layout_video = QVBoxLayout(tab_video)
         self.btn_extract_vid_possible = QPushButton("Extract Possible Feeding Clips")
+        self.btn_review_feedings = QPushButton("Rank && Review Feeding Clips")
         self.btn_trim = QPushButton("Trim Video & Log")
         self.btn_downsize = QPushButton("Downsize Video")
         layout_video.addWidget(self.btn_extract_vid_possible)
+        layout_video.addWidget(self.btn_review_feedings)
         layout_video.addWidget(self.btn_trim)
         layout_video.addWidget(self.btn_downsize)
         layout_video.addStretch()
@@ -295,6 +298,7 @@ class AnalyzerGUI(QMainWindow):
         self.btn_plot_steps.clicked.connect(self.run_plot_steps)
         self.btn_baselines.clicked.connect(self.run_baselines)
         self.btn_extract_vid_possible.clicked.connect(self.run_extract_vid_possible)
+        self.btn_review_feedings.clicked.connect(self.run_review_feedings)
         self.btn_trim.clicked.connect(self.run_trim)
         self.btn_downsize.clicked.connect(self.run_downsize)
 
@@ -520,6 +524,15 @@ class AnalyzerGUI(QMainWindow):
             pre_pad, post_pad, min_dur, max_dur, min_avg = dialog.get_settings()
             out_folder = os.path.join(os.path.dirname(self.vid_path_input.text()), f"{base_name}_possible_feedings_clips")
             self.run_task_in_bg(self.core.extract_possible_feeding_clips, sequence_csv, self.selected_log_path, self.vid_path_input.text(), out_folder, pre_pad, post_pad, min_dur, max_dur, min_avg)
+
+    def run_review_feedings(self):
+        script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..",
+                              "PostProcessCodes", "Aruco_manyBees", "feeding_review_gui.py")
+        folder = ""
+        if self.selected_log_path and self.vid_path_input.text():
+            base_name = os.path.splitext(os.path.basename(self.selected_log_path))[0]
+            folder = os.path.join(os.path.dirname(self.vid_path_input.text()), f"{base_name}_possible_feedings_clips")
+        subprocess.Popen([sys.executable, os.path.normpath(script), folder if os.path.isdir(folder) else ""])
 
     def run_trim(self):
         if not self.check_log_path(): return

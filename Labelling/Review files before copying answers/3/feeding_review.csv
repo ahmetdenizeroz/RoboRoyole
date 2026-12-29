@@ -1,0 +1,112 @@
+Clip,Decision,Type,Score,Longest Calm Stretch (s),Tongue Seen (s),Contact Start In Clip (s),Contact End In Clip (s),Contact Start In Video,Contact End In Video,Recording,Contact Start (Clock),Contact Start Since First Recording
+first4hours_clip_001_4989_to_5264.mp4,feeding,quick lick,96.0,1.3,0.0,1.9,3.9,00:02:48.2,00:02:50.2,first4hours,2026-09-18 10:45:30,00:02:48.2
+first4hours_clip_002_15336_to_15611.mp4,feeding,drinking,99.9,3.6,1.0,1.4,6.5,00:08:32.6,00:08:37.7,first4hours,2026-09-18 10:51:14,00:08:32.6
+first4hours_clip_003_18242_to_18469.mp4,feeding,quick lick,91.6,0.9,1.9,1.4,4.1,00:10:09.5,00:10:12.2,first4hours,2026-09-18 10:52:51,00:10:09.5
+first4hours_clip_004_19257_to_19531.mp4,feeding,quick lick,94.1,0.7,1.2,1.3,3.7,00:10:43.2,00:10:45.6,first4hours,2026-09-18 10:53:25,00:10:43.2
+first4hours_clip_005_19692_to_19906.mp4,feeding,drinking,97.4,1.4,0.6,1.4,4.3,00:10:57.8,00:11:00.7,first4hours,2026-09-18 10:53:39,00:10:57.8
+first4hours_clip_006_25858_to_26181.mp4,feeding,drinking,99.9,3.0,0.0,1.3,8.3,00:14:23.2,00:14:30.2,first4hours,2026-09-18 10:57:05,00:14:23.2
+first4hours_clip_007_27601_to_28034.mp4,feeding,quick lick,97.7,1.4,0.8,2.9,6.6,00:15:22.9,00:15:26.6,first4hours,2026-09-18 10:58:04,00:15:22.9
+first4hours_clip_008_29202_to_29449.mp4,feeding,drinking,99.0,1.5,0.0,1.5,4.3,00:16:14.9,00:16:17.7,first4hours,2026-09-18 10:58:56,00:16:14.9
+first4hours_clip_009_30500_to_30756.mp4,feeding,quick lick,63.3,0.1,1.2,1.8,3.7,00:16:58.5,00:17:00.4,first4hours,2026-09-18 10:59:40,00:16:58.5
+first4hours_clip_010_34071_to_34296.mp4,feeding,quick lick,32.6,0.0,0.5,1.4,3.3,00:18:57.1,00:18:59.0,first4hours,2026-09-18 11:01:39,00:18:57.1
+first4hours_clip_011_34724_to_35019.mp4,feeding,drinking,95.5,1.4,0.3,1.5,4.0,00:19:19.0,00:19:21.5,first4hours,2026-09-18 11:02:00,00:19:19.0
+first4hours_clip_012_39111_to_39449.mp4,feeding,drinking,99.7,2.3,2.8,2.0,6.4,00:21:45.7,00:21:50.1,first4hours,2026-09-18 11:04:27,00:21:45.7
+first4hours_clip_013_40429_to_40644.mp4,feeding,quick lick,95.7,1.1,0.9,1.9,4.3,00:22:29.5,00:22:31.9,first4hours,2026-09-18 11:05:11,00:22:29.5
+first4hours_clip_014_41674_to_41884.mp4,rejected,passing,1.4,0.0,0.0,,,,,first4hours,,
+first4hours_clip_015_44701_to_45430.mp4,feeding,drinking,99.9,1.9,1.6,3.4,7.3,00:24:53.4,00:24:57.3,first4hours,2026-09-18 11:07:35,00:24:53.4
+first4hours_clip_016_79103_to_79574.mp4,feeding,drinking,99.8,2.9,2.9,3.2,7.4,00:43:60.0,00:44:04.2,first4hours,2026-09-18 11:26:41,00:43:60.0
+first4hours_clip_017_80784_to_81057.mp4,feeding,quick lick,97.1,1.5,1.3,2.4,4.7,00:44:55.2,00:44:57.5,first4hours,2026-09-18 11:27:37,00:44:55.2
+first4hours_clip_018_86726_to_86962.mp4,feeding,quick lick,53.6,0.2,0.0,2.4,3.8,00:48:13.3,00:48:14.7,first4hours,2026-09-18 11:30:55,00:48:13.3
+first4hours_clip_019_87080_to_87824.mp4,feeding,drinking,100.0,10.7,1.6,5.5,17.5,00:48:28.2,00:48:40.2,first4hours,2026-09-18 11:31:10,00:48:28.2
+first4hours_clip_020_88495_to_88737.mp4,feeding,drinking,98.9,1.8,0.9,1.5,5.1,00:49:11.3,00:49:14.9,first4hours,2026-09-18 11:31:53,00:49:11.3
+first4hours_clip_021_89169_to_89388.mp4,feeding,drinking,98.8,1.7,0.8,2.3,5.0,00:49:34.6,00:49:37.3,first4hours,2026-09-18 11:32:16,00:49:34.6
+first4hours_clip_022_89746_to_90467.mp4,feeding,drinking,100.0,13.9,3.2,1.5,17.2,00:49:53.0,00:50:08.7,first4hours,2026-09-18 11:32:35,00:49:53.0
+first4hours_clip_023_93354_to_93593.mp4,feeding,drinking,97.9,1.7,2.0,1.6,4.1,00:51:53.4,00:51:55.9,first4hours,2026-09-18 11:34:35,00:51:53.4
+first4hours_clip_024_100057_to_100271.mp4,feeding,drinking,97.9,1.5,0.3,1.3,4.1,00:55:36.5,00:55:39.3,first4hours,2026-09-18 11:38:18,00:55:36.5
+first4hours_clip_025_100684_to_100897.mp4,feeding,quick lick,88.2,0.1,1.7,1.3,4.0,00:55:57.4,00:56:00.1,first4hours,2026-09-18 11:38:39,00:55:57.4
+first4hours_clip_026_101877_to_102129.mp4,feeding,quick lick,62.6,0.4,0.6,2.2,4.2,00:56:38.1,00:56:40.1,first4hours,2026-09-18 11:39:20,00:56:38.1
+first4hours_clip_027_105553_to_105768.mp4,feeding,drinking,99.8,2.6,0.6,1.2,4.9,00:58:39.6,00:58:43.3,first4hours,2026-09-18 11:41:21,00:58:39.6
+first4hours_clip_028_106461_to_106706.mp4,feeding,drinking,99.6,2.2,0.4,1.3,4.5,00:59:10.0,00:59:13.2,first4hours,2026-09-18 11:41:52,00:59:10.0
+first4hours_clip_029_110478_to_110709.mp4,feeding,quick lick,96.0,0.9,1.7,1.3,3.5,01:01:23.9,01:01:26.1,first4hours,2026-09-18 11:44:05,01:01:23.9
+first4hours_clip_030_114861_to_115082.mp4,feeding,drinking,98.9,1.4,2.0,1.2,5.2,01:03:49.9,01:03:53.9,first4hours,2026-09-18 11:46:31,01:03:49.9
+first4hours_clip_031_127667_to_127969.mp4,feeding,drinking,99.8,2.5,0.4,1.4,5.8,01:10:57.0,01:11:01.4,first4hours,2026-09-18 11:53:38,01:10:57.0
+first4hours_clip_032_129501_to_130122.mp4,feeding,drinking,100.0,4.8,0.5,1.2,7.4,01:11:57.9,01:12:04.1,first4hours,2026-09-18 11:54:39,01:11:57.9
+first4hours_clip_033_130769_to_131072.mp4,feeding,drinking,100.0,4.2,0.4,1.2,6.6,01:12:40.2,01:12:45.6,first4hours,2026-09-18 11:55:22,01:12:40.2
+first4hours_clip_034_133983_to_134269.mp4,feeding,drinking,99.5,2.1,0.3,1.4,5.1,01:14:27.5,01:14:31.2,first4hours,2026-09-18 11:57:09,01:14:27.5
+first4hours_clip_035_134470_to_134782.mp4,feeding,drinking,100.0,3.8,0.5,1.6,6.4,01:14:43.9,01:14:48.7,first4hours,2026-09-18 11:57:25,01:14:43.9
+first4hours_clip_036_137914_to_138158.mp4,feeding,drinking,97.5,1.5,0.3,1.4,3.9,01:16:38.5,01:16:41.0,first4hours,2026-09-18 11:59:20,01:16:38.5
+first4hours_clip_037_139015_to_139240.mp4,feeding,drinking,98.6,1.7,0.0,1.3,4.3,01:17:15.1,01:17:18.1,first4hours,2026-09-18 11:59:57,01:17:15.1
+first4hours_clip_038_139383_to_139620.mp4,feeding,drinking,99.5,1.7,0.0,1.2,3.9,01:17:27.3,01:17:30.0,first4hours,2026-09-18 12:00:09,01:17:27.3
+first4hours_clip_039_139721_to_140065.mp4,feeding,drinking,99.5,2.0,0.5,1.3,4.3,01:17:38.7,01:17:41.7,first4hours,2026-09-18 12:00:20,01:17:38.7
+first4hours_clip_040_141001_to_141262.mp4,rejected,passing,12.6,0.0,0.0,5.6,6.8,01:18:25.6,01:18:26.8,first4hours,2026-09-18 12:01:07,01:18:25.6
+first4hours_clip_041_141691_to_141921.mp4,rejected,passing,10.7,0.0,0.0,4.3,5.9,01:18:47.3,01:18:48.9,first4hours,2026-09-18 12:01:29,01:18:47.3
+first4hours_clip_042_142046_to_142337.mp4,feeding,drinking,100.0,3.8,0.6,1.5,6.6,01:18:56.4,01:19:01.5,first4hours,2026-09-18 12:01:38,01:18:56.4
+first4hours_clip_043_143884_to_144125.mp4,feeding,quick lick,51.5,0.2,0.0,1.4,3.4,01:19:57.5,01:19:59.5,first4hours,2026-09-18 12:02:39,01:19:57.5
+first4hours_clip_044_144970_to_145182.mp4,rejected,passing,11.9,0.0,0.4,1.5,2.6,01:20:33.8,01:20:34.9,first4hours,2026-09-18 12:03:15,01:20:33.8
+first4hours_clip_045_262847_to_263090.mp4,rejected,passing,69.5,0.8,0.0,3.7,5.0,02:26:05.3,02:26:06.6,first4hours,2026-09-18 13:08:47,02:26:05.3
+first4hours_clip_046_267981_to_268217.mp4,rejected,passing,27.8,0.2,0.0,2.6,3.8,02:28:55.3,02:28:56.5,first4hours,2026-09-18 13:11:37,02:28:55.3
+first4hours_clip_047_269469_to_269692.mp4,rejected,passing,9.1,0.0,0.0,4.3,4.9,02:29:46.6,02:29:47.2,first4hours,2026-09-18 13:12:28,02:29:46.6
+first4hours_clip_048_272776_to_273003.mp4,feeding,quick lick,93.5,0.9,0.0,1.2,3.3,02:31:33.7,02:31:35.8,first4hours,2026-09-18 13:14:15,02:31:33.7
+first4hours_clip_049_274213_to_274428.mp4,rejected,passing,13.8,0.0,0.0,2.5,4.0,02:32:22.9,02:32:24.4,first4hours,2026-09-18 13:15:04,02:32:22.9
+first4hours_clip_050_274530_to_274917.mp4,feeding,drinking,99.1,1.3,1.4,6.0,10.1,02:32:37.0,02:32:41.1,first4hours,2026-09-18 13:15:19,02:32:37.0
+first4hours_clip_051_275186_to_275417.mp4,feeding,drinking,99.5,1.1,0.3,1.2,5.8,02:32:54.1,02:32:58.7,first4hours,2026-09-18 13:15:36,02:32:54.1
+first4hours_clip_052_275648_to_275871.mp4,feeding,drinking,98.0,1.4,0.6,1.2,4.2,02:33:09.5,02:33:12.5,first4hours,2026-09-18 13:15:51,02:33:09.5
+first4hours_clip_053_278069_to_278278.mp4,rejected,passing,3.7,0.0,0.0,1.7,2.4,02:34:30.7,02:34:31.4,first4hours,2026-09-18 13:17:12,02:34:30.7
+first4hours_clip_054_285555_to_286061.mp4,rejected,passing,56.8,0.3,0.0,2.9,4.1,02:38:41.4,02:38:42.6,first4hours,2026-09-18 13:21:23,02:38:41.4
+first4hours_clip_055_286958_to_287370.mp4,rejected,passing,3.2,0.0,0.0,1.7,1.8,02:39:27.0,02:39:27.1,first4hours,2026-09-18 13:22:08,02:39:27.0
+first4hours_clip_056_287943_to_288195.mp4,rejected,passing,9.1,0.0,0.0,4.4,5.2,02:40:02.5,02:40:03.3,first4hours,2026-09-18 13:22:44,02:40:02.5
+first4hours_clip_057_288350_to_288715.mp4,rejected,passing,18.3,0.0,0.0,4.2,5.8,02:40:15.9,02:40:17.5,first4hours,2026-09-18 13:22:57,02:40:15.9
+first4hours_clip_058_289002_to_289267.mp4,rejected,passing,4.5,0.0,0.0,3.3,3.8,02:40:36.7,02:40:37.2,first4hours,2026-09-18 13:23:18,02:40:36.7
+first4hours_clip_059_293691_to_293939.mp4,feeding,drinking,95.4,2.0,0.0,2.8,5.7,02:43:12.5,02:43:15.4,first4hours,2026-09-18 13:25:54,02:43:12.5
+first4hours_clip_060_296225_to_296635.mp4,rejected,passing,8.0,0.0,0.3,10.2,10.3,02:44:44.4,02:44:44.5,first4hours,2026-09-18 13:27:26,02:44:44.4
+first4hours_clip_061_297483_to_297856.mp4,rejected,passing,1.4,0.0,0.0,,,,,first4hours,,
+first4hours_clip_062_303720_to_303957.mp4,feeding,drinking,99.6,2.8,0.0,1.4,4.9,02:48:45.4,02:48:48.9,first4hours,2026-09-18 13:31:27,02:48:45.4
+first4hours_clip_063_308974_to_309211.mp4,feeding,quick lick,28.4,0.5,0.3,4.2,5.1,02:51:43.3,02:51:44.2,first4hours,2026-09-18 13:34:25,02:51:43.3
+first4hours_clip_064_314612_to_314899.mp4,feeding,drinking,99.7,3.3,1.7,3.5,7.5,02:54:50.6,02:54:54.6,first4hours,2026-09-18 13:37:32,02:54:50.6
+first4hours_clip_065_315082_to_315350.mp4,feeding,drinking,99.9,3.3,3.3,2.4,6.7,02:55:05.1,02:55:09.4,first4hours,2026-09-18 13:37:47,02:55:05.1
+first4hours_clip_066_316138_to_316689.mp4,feeding,drinking,100.0,12.0,1.3,1.4,14.8,02:55:39.3,02:55:52.7,first4hours,2026-09-18 13:38:21,02:55:39.3
+first4hours_clip_067_318005_to_318462.mp4,rejected,passing,18.1,0.1,0.0,5.8,6.5,02:56:46.0,02:56:46.7,first4hours,2026-09-18 13:39:27,02:56:46.0
+first4hours_clip_068_318717_to_320423.mp4,rejected,passing,0.4,0.0,0.0,,,,,first4hours,,
+first4hours_clip_069_320679_to_329954.mp4,rejected,passing,8.1,0.1,0.0,200.5,200.8,03:01:29.8,03:01:30.1,first4hours,2026-09-18 13:44:11,03:01:29.8
+second4hours_clip_001_2394_to_2690.mp4,rejected,passing,14.2,0.0,0.0,7.7,8.7,00:01:27.5,00:01:28.5,second4hours,2026-09-18 14:44:54,04:02:12.5
+second4hours_clip_002_3917_to_4128.mp4,feeding,drinking,99.2,1.7,1.7,1.3,4.9,00:02:11.9,00:02:15.5,second4hours,2026-09-18 14:45:38,04:02:56.9
+second4hours_clip_003_6668_to_6905.mp4,feeding,quick lick,96.4,0.8,0.8,1.3,4.5,00:03:43.6,00:03:46.8,second4hours,2026-09-18 14:47:10,04:04:28.6
+second4hours_clip_004_10434_to_10668.mp4,feeding,quick lick,98.1,0.7,1.4,1.2,4.5,00:05:49.0,00:05:52.3,second4hours,2026-09-18 14:49:16,04:06:34.0
+second4hours_clip_005_22392_to_22652.mp4,feeding,drinking,99.9,3.6,3.9,1.5,6.0,00:12:27.9,00:12:32.4,second4hours,2026-09-18 14:55:54,04:13:12.9
+second4hours_clip_006_23379_to_23656.mp4,feeding,drinking,99.3,1.9,1.0,1.5,5.5,00:13:00.8,00:13:04.8,second4hours,2026-09-18 14:56:27,04:13:45.8
+second4hours_clip_007_32387_to_32602.mp4,rejected,passing,32.9,0.0,0.0,2.8,5.4,00:18:02.4,00:18:05.0,second4hours,2026-09-18 15:01:29,04:18:47.4
+second4hours_clip_008_33949_to_34237.mp4,feeding,drinking,96.6,1.1,1.7,2.7,6.1,00:18:54.3,00:18:57.7,second4hours,2026-09-18 15:02:21,04:19:39.3
+second4hours_clip_009_36766_to_36977.mp4,feeding,quick lick,82.7,0.3,1.7,1.9,5.3,00:20:27.4,00:20:30.8,second4hours,2026-09-18 15:03:54,04:21:12.4
+second4hours_clip_010_45100_to_45326.mp4,rejected,passing,11.7,0.1,0.0,4.5,5.2,00:25:07.8,00:25:08.5,second4hours,2026-09-18 15:08:34,04:25:52.8
+second4hours_clip_011_47605_to_47819.mp4,feeding,quick lick,66.4,0.2,1.3,1.6,3.3,00:26:28.4,00:26:30.1,second4hours,2026-09-18 15:09:55,04:27:13.4
+second4hours_clip_012_48174_to_48389.mp4,rejected,passing,56.2,0.1,0.3,1.5,3.5,00:26:47.3,00:26:49.3,second4hours,2026-09-18 15:10:14,04:27:32.3
+second4hours_clip_013_51942_to_52166.mp4,rejected,passing,22.2,0.0,0.0,1.6,3.7,00:28:53.0,00:28:55.1,second4hours,2026-09-18 15:12:20,04:29:38.0
+second4hours_clip_014_52741_to_52979.mp4,feeding,drinking,98.3,1.3,3.5,1.4,5.0,00:29:19.4,00:29:23.0,second4hours,2026-09-18 15:12:46,04:30:04.4
+second4hours_clip_015_61464_to_61955.mp4,feeding,drinking,100.0,4.3,3.5,1.4,7.8,00:34:10.2,00:34:16.6,second4hours,2026-09-18 15:17:37,04:34:55.2
+second4hours_clip_016_62642_to_62887.mp4,rejected,passing,30.5,0.2,0.0,5.5,7.2,00:34:53.6,00:34:55.3,second4hours,2026-09-18 15:18:20,04:35:38.6
+second4hours_clip_017_320778_to_321221.mp4,rejected,passing,0.4,0.0,0.0,,,,,second4hours,,
+second4hours_clip_018_321534_to_321841.mp4,feeding,drinking,99.5,2.1,0.7,2.7,6.6,02:58:40.5,02:58:44.4,second4hours,2026-09-18 17:42:07,06:59:25.5
+second4hours_clip_019_322995_to_323258.mp4,feeding,quick lick,86.3,0.8,0.9,3.4,5.0,02:59:29.9,02:59:31.5,second4hours,2026-09-18 17:42:56,07:00:14.9
+second4hours_clip_020_323558_to_323827.mp4,feeding,quick lick,88.9,1.0,1.0,2.4,4.0,02:59:47.7,02:59:49.3,second4hours,2026-09-18 17:43:14,07:00:32.7
+second4hours_clip_021_324714_to_324950.mp4,rejected,passing,68.2,0.4,0.6,2.4,4.1,03:00:26.2,03:00:27.9,second4hours,2026-09-18 17:43:53,07:01:11.2
+second4hours_clip_022_327808_to_328057.mp4,feeding,drinking,98.9,2.0,2.3,1.7,4.6,03:02:08.6,03:02:11.5,second4hours,2026-09-18 17:45:35,07:02:53.6
+second4hours_clip_023_329904_to_330216.mp4,feeding,quick lick,84.3,0.4,1.6,1.8,4.0,03:03:18.6,03:03:20.8,second4hours,2026-09-18 17:46:45,07:04:03.6
+second4hours_clip_024_337316_to_337526.mp4,rejected,passing,5.2,0.0,0.4,1.5,2.2,03:07:25.4,03:07:26.1,second4hours,2026-09-18 17:50:52,07:08:10.4
+second4hours_clip_025_338118_to_338527.mp4,feeding,drinking,99.6,2.5,2.8,7.9,11.6,03:07:58.5,03:08:02.2,second4hours,2026-09-18 17:51:25,07:08:43.5
+second4hours_clip_026_346923_to_347163.mp4,feeding,quick lick,90.2,0.9,1.1,2.8,5.0,03:12:46.9,03:12:49.1,second4hours,2026-09-18 17:56:13,07:13:31.9
+second4hours_clip_027_347242_to_347461.mp4,rejected,passing,25.2,0.1,0.0,1.7,3.5,03:12:56.4,03:12:58.2,second4hours,2026-09-18 17:56:23,07:13:41.4
+second4hours_clip_028_350425_to_350686.mp4,feeding,drinking,99.6,1.9,2.8,1.4,4.6,03:14:42.2,03:14:45.4,second4hours,2026-09-18 17:58:09,07:15:27.2
+second4hours_clip_029_350824_to_351050.mp4,feeding,drinking,99.5,2.1,2.8,1.3,4.5,03:14:55.4,03:14:58.6,second4hours,2026-09-18 17:58:22,07:15:40.4
+second4hours_clip_030_352777_to_352989.mp4,feeding,drinking,97.7,1.5,2.5,1.3,4.2,03:16:00.5,03:16:03.4,second4hours,2026-09-18 17:59:27,07:16:45.5
+second4hours_clip_031_353249_to_353560.mp4,feeding,drinking,96.4,1.1,2.5,1.5,4.3,03:16:16.5,03:16:19.3,second4hours,2026-09-18 17:59:43,07:17:01.5
+second4hours_clip_032_353931_to_354202.mp4,feeding,drinking,99.5,2.1,3.0,1.4,4.7,03:16:39.1,03:16:42.4,second4hours,2026-09-18 18:00:06,07:17:24.1
+second4hours_clip_033_354691_to_354906.mp4,feeding,quick lick,84.8,0.5,1.5,1.7,3.7,03:17:04.7,03:17:06.7,second4hours,2026-09-18 18:00:31,07:17:49.7
+second4hours_clip_034_355093_to_355340.mp4,feeding,quick lick,91.1,0.4,1.2,4.1,6.4,03:17:20.5,03:17:22.8,second4hours,2026-09-18 18:00:47,07:18:05.5
+second4hours_clip_035_356264_to_356477.mp4,feeding,drinking,95.6,1.1,1.6,1.4,4.9,03:17:56.9,03:18:00.4,second4hours,2026-09-18 18:01:23,07:18:41.9
+second4hours_clip_036_361544_to_361767.mp4,feeding,drinking,92.4,1.0,1.9,1.5,4.0,03:20:53.0,03:20:55.5,second4hours,2026-09-18 18:04:19,07:21:38.0
+second4hours_clip_037_361914_to_362163.mp4,rejected,passing,0.7,0.0,0.0,6.5,6.6,03:21:10.3,03:21:10.4,second4hours,2026-09-18 18:04:37,07:21:55.3
+second4hours_clip_038_365190_to_365424.mp4,rejected,passing,2.0,0.0,0.0,6.1,6.6,03:22:59.1,03:22:59.6,second4hours,2026-09-18 18:06:26,07:23:44.1
+second4hours_clip_039_375037_to_375420.mp4,feeding,drinking,99.6,2.3,2.9,5.1,8.7,03:28:26.3,03:28:29.9,second4hours,2026-09-18 18:11:53,07:29:11.3
+second4hours_clip_040_380499_to_380910.mp4,feeding,drinking,99.9,3.5,3.3,2.1,6.4,03:31:25.4,03:31:29.7,second4hours,2026-09-18 18:14:52,07:32:10.4
+second4hours_clip_041_380969_to_381256.mp4,feeding,drinking,97.3,1.1,2.8,2.4,5.7,03:31:41.4,03:31:44.7,second4hours,2026-09-18 18:15:08,07:32:26.4
+second4hours_clip_042_381925_to_382295.mp4,feeding,drinking,99.9,3.0,3.9,2.3,7.9,03:32:13.1,03:32:18.7,second4hours,2026-09-18 18:15:40,07:32:58.1

@@ -9,6 +9,7 @@ from PySide6.QtWidgets import (
 from PySide6.QtCore import QThread, Signal, Qt
 
 from clip_extractor_core import ClipExtractorCore
+from feeding_review_gui import FeedingReviewWidget
 
 class ExtractionWorker(QThread):
     progress_updated = Signal(int, int)
@@ -128,7 +129,7 @@ class ClipExtractorGUI(QMainWindow):
         settings_layout.addWidget(QLabel("Min Duration (seconds):"))
         self.min_sec_spin = QSpinBox()
         self.min_sec_spin.setRange(1, 3600)
-        self.min_sec_spin.setValue(5)
+        self.min_sec_spin.setValue(2)
         settings_layout.addWidget(self.min_sec_spin)
         
         settings_layout.addWidget(QLabel("Padding (seconds):"))
@@ -150,7 +151,11 @@ class ClipExtractorGUI(QMainWindow):
         self.tabs.addTab(extractor_widget, "Extract Clips")
         
         
-        # --- TAB 2: Feeding Plotter ---
+        # --- TAB 2: Rank & Review ---
+        self.review = FeedingReviewWidget()
+        self.tabs.addTab(self.review, "Rank && Review Feedings")
+
+        # --- TAB 3: Feeding Plotter ---
         plotter_widget = QWidget()
         plot_layout = QVBoxLayout(plotter_widget)
         
@@ -211,6 +216,10 @@ class ClipExtractorGUI(QMainWindow):
         
         self.tabs.addTab(plotter_widget, "Feeding Plotter")
 
+
+    def closeEvent(self, event):
+        self.review.stop()
+        super().closeEvent(event)
 
     # --- Browse Helpers ---
     def browse_video(self):
@@ -320,6 +329,8 @@ class ClipExtractorGUI(QMainWindow):
     def extraction_done(self, message, files):
         self.extract_btn.setEnabled(True)
         self.progress_bar.setValue(100)
+        if files:
+            self.review.folder_input.setText(self.out_input.text())
         QMessageBox.information(self, "Finished", f"{message}\nExtracted {len(files)} clips.")
         
     def extraction_error(self, err_msg):

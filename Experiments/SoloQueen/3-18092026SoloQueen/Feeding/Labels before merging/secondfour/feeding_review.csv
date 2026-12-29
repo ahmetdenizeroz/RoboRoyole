@@ -1,0 +1,43 @@
+Clip,Decision,Type,Score,Longest Calm Stretch (s),Tongue Seen (s),Contact Start In Clip (s),Contact End In Clip (s),Contact Start In Video,Contact End In Video
+second4hours_clip_001_2394_to_2690.mp4,rejected,passing,14.2,0.0,0.0,7.7,8.7,00:01:27.5,00:01:28.5
+second4hours_clip_002_3917_to_4128.mp4,feeding,drinking,99.2,1.7,1.7,1.3,4.9,00:02:11.9,00:02:15.5
+second4hours_clip_003_6668_to_6905.mp4,feeding,quick lick,96.4,0.8,0.8,1.3,4.5,00:03:43.6,00:03:46.8
+second4hours_clip_004_10434_to_10668.mp4,feeding,quick lick,98.1,0.7,1.4,1.2,4.5,00:05:49.0,00:05:52.3
+second4hours_clip_005_22392_to_22652.mp4,feeding,drinking,99.9,3.6,3.9,1.5,6.0,00:12:27.9,00:12:32.4
+second4hours_clip_006_23379_to_23656.mp4,feeding,drinking,99.3,1.9,1.0,1.5,5.5,00:13:00.8,00:13:04.8
+second4hours_clip_007_32387_to_32602.mp4,rejected,passing,32.9,0.0,0.0,2.8,5.4,00:18:02.4,00:18:05.0
+second4hours_clip_008_33949_to_34237.mp4,feeding,drinking,96.6,1.1,1.7,2.7,6.1,00:18:54.3,00:18:57.7
+second4hours_clip_009_36766_to_36977.mp4,feeding,quick lick,82.7,0.3,1.7,1.9,5.3,00:20:27.4,00:20:30.8
+second4hours_clip_010_45100_to_45326.mp4,rejected,passing,11.7,0.1,0.0,4.5,5.2,00:25:07.8,00:25:08.5
+second4hours_clip_011_47605_to_47819.mp4,feeding,quick lick,66.4,0.2,1.3,1.6,3.3,00:26:28.4,00:26:30.1
+second4hours_clip_012_48174_to_48389.mp4,rejected,passing,56.2,0.1,0.3,1.5,3.5,00:26:47.3,00:26:49.3
+second4hours_clip_013_51942_to_52166.mp4,rejected,passing,22.2,0.0,0.0,1.6,3.7,00:28:53.0,00:28:55.1
+second4hours_clip_014_52741_to_52979.mp4,feeding,drinking,98.3,1.3,3.5,1.4,5.0,00:29:19.4,00:29:23.0
+second4hours_clip_015_61464_to_61955.mp4,feeding,drinking,100.0,4.3,3.5,1.4,7.8,00:34:10.2,00:34:16.6
+second4hours_clip_016_62642_to_62887.mp4,rejected,passing,30.5,0.2,0.0,5.5,7.2,00:34:53.6,00:34:55.3
+second4hours_clip_017_320778_to_321221.mp4,rejected,passing,0.4,0.0,0.0,,,,
+second4hours_clip_018_321534_to_321841.mp4,feeding,drinking,99.5,2.1,0.7,2.7,6.6,02:58:40.5,02:58:44.4
+second4hours_clip_019_322995_to_323258.mp4,feeding,quick lick,86.3,0.8,0.9,3.4,5.0,02:59:29.9,02:59:31.5
+second4hours_clip_020_323558_to_323827.mp4,feeding,quick lick,88.9,1.0,1.0,2.4,4.0,02:59:47.7,02:59:49.3
+second4hours_clip_021_324714_to_324950.mp4,rejected,passing,68.2,0.4,0.6,2.4,4.1,03:00:26.2,03:00:27.9
+second4hours_clip_022_327808_to_328057.mp4,feeding,drinking,98.9,2.0,2.3,1.7,4.6,03:02:08.6,03:02:11.5
+second4hours_clip_023_329904_to_330216.mp4,feeding,quick lick,84.3,0.4,1.6,1.8,4.0,03:03:18.6,03:03:20.8
+second4hours_clip_024_337316_to_337526.mp4,rejected,passing,5.2,0.0,0.4,1.5,2.2,03:07:25.4,03:07:26.1
+second4hours_clip_025_338118_to_338527.mp4,feeding,drinking,99.6,2.5,2.8,7.9,11.6,03:07:58.5,03:08:02.2
+second4hours_clip_026_346923_to_347163.mp4,feeding,quick lick,90.2,0.9,1.1,2.8,5.0,03:12:46.9,03:12:49.1
+second4hours_clip_027_347242_to_347461.mp4,rejected,passing,25.2,0.1,0.0,1.7,3.5,03:12:56.4,03:12:58.2
+second4hours_clip_028_350425_to_350686.mp4,feeding,drinking,99.6,1.9,2.8,1.4,4.6,03:14:42.2,03:14:45.4
+second4hours_clip_029_350824_to_351050.mp4,feeding,drinking,99.5,2.1,2.8,1.3,4.5,03:14:55.4,03:14:58.6
+second4hours_clip_030_352777_to_352989.mp4,feeding,drinking,97.7,1.5,2.5,1.3,4.2,03:16:00.5,03:16:03.4
+second4hours_clip_031_353249_to_353560.mp4,feeding,drinking,96.4,1.1,2.5,1.5,4.3,03:16:16.5,03:16:19.3
+second4hours_clip_032_353931_to_354202.mp4,feeding,drinking,99.5,2.1,3.0,1.4,4.7,03:16:39.1,03:16:42.4
+second4hours_clip_033_354691_to_354906.mp4,feeding,quick lick,84.8,0.5,1.5,1.7,3.7,03:17:04.7,03:17:06.7
+second4hours_clip_034_355093_to_355340.mp4,feeding,quick lick,91.1,0.4,1.2,4.1,6.4,03:17:20.5,03:17:22.8
+second4hours_clip_035_356264_to_356477.mp4,feeding,drinking,95.6,1.1,1.6,1.4,4.9,03:17:56.9,03:18:00.4
+second4hours_clip_036_361544_to_361767.mp4,feeding,drinking,92.4,1.0,1.9,1.5,4.0,03:20:53.0,03:20:55.5
+second4hours_clip_037_361914_to_362163.mp4,rejected,passing,0.7,0.0,0.0,6.5,6.6,03:21:10.3,03:21:10.4
+second4hours_clip_038_365190_to_365424.mp4,rejected,passing,2.0,0.0,0.0,6.1,6.6,03:22:59.1,03:22:59.6
+second4hours_clip_039_375037_to_375420.mp4,feeding,drinking,99.6,2.3,2.9,5.1,8.7,03:28:26.3,03:28:29.9
+second4hours_clip_040_380499_to_380910.mp4,feeding,drinking,99.9,3.5,3.3,2.1,6.4,03:31:25.4,03:31:29.7
+second4hours_clip_041_380969_to_381256.mp4,feeding,drinking,97.3,1.1,2.8,2.4,5.7,03:31:41.4,03:31:44.7
+second4hours_clip_042_381925_to_382295.mp4,feeding,drinking,99.9,3.0,3.9,2.3,7.9,03:32:13.1,03:32:18.7

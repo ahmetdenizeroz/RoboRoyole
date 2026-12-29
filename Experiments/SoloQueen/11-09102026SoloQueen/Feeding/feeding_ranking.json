@@ -1,0 +1,37 @@
+{
+ "boxes": {
+  "trimmed": [
+   1473,
+   801,
+   226,
+   46
+  ]
+ },
+ "manual": {
+  "trimmed_clip_140_93585_to_93773.mp4": true,
+  "trimmed_clip_082_49031_to_49230.mp4": true,
+  "trimmed_clip_010_7286_to_7474.mp4": true,
+  "trimmed_clip_139_92505_to_92661.mp4": true,
+  "trimmed_clip_088_51477_to_51650.mp4": false,
+  "trimmed_clip_217_153065_to_153234.mp4": true,
+  "trimmed_clip_120_74560_to_74746.mp4": false,
+  "trimmed_clip_005_5787_to_5926.mp4": true,
+  "trimmed_clip_012_11350_to_11545.mp4": false,
+  "trimmed_clip_009_7003_to_7173.mp4": true,
+  "trimmed_clip_085_50576_to_50777.mp4": false,
+  "trimmed_clip_067_39602_to_39770.mp4": false,
+  "trimmed_clip_086_50834_to_51006.mp4": false,
+  "trimmed_clip_251_284684_to_284813.mp4": false,
+  "trimmed_clip_255_286482_to_286672.mp4": false,
+  "trimmed_clip_105_62762_to_62896.mp4": false
+ },
+ "types": {
+  "trimmed_clip_140_93585_to_93773.mp4": "quick lick",
+  "trimmed_clip_082_49031_to_49230.mp4": "quick lick",
+  "trimmed_clip_010_7286_to_7474.mp4": "quick lick",
+  "trimmed_clip_139_92505_to_92661.mp4": "quick lick",
+  "trimmed_clip_217_153065_to_153234.mp4": "quick lick",
+  "trimmed_clip_005_5787_to_5926.mp4": "quick lick",
+  "trimmed_clip_009_7003_to_7173.mp4": "quick lick"
+ }
+}

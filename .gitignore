@@ -18,4 +18,6 @@ __pycache__/
 
 # IDE
 .vscode/
-
+
+# Saved clip rankings with previews (100MB+, made again by ranking)
+feeding_ranking_saved.npz*
