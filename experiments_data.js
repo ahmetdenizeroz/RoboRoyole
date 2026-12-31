@@ -10,19 +10,19 @@ const EXPERIMENTS_DATA = [
     "total_frames": 1080000,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/1-25082026SoloQueen/2026-08-27_output/2026-08-27_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/1-25082026SoloQueen/2026-08-27_output/2026-08-27_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/1-25082026SoloQueen/SoloQueenExperiment1_Outputs/2026-08-27_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/1-25082026SoloQueen/SoloQueenExperiment1_Outputs/2026-08-27_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/1-25082026SoloQueen/2026-08-27_output/2026-08-27_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/1-25082026SoloQueen/2026-08-27_output/2026-08-27_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/1-25082026SoloQueen/SoloQueenExperiment1_Outputs/2026-08-27_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/1-25082026SoloQueen/SoloQueenExperiment1_Outputs/2026-08-27_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
       {
         "filename": "2026-08-27_trajectory_id_1.png",
         "label": "Queen Trajectory Map",
-        "path": "Experiments/SoloQueen/1-25082026SoloQueen/2026-08-27_output/2026-08-27_trajectory_id_1.png"
+        "path": "Experiments/SoloQueen/1-25082026SoloQueen/SoloQueenExperiment1_Outputs/2026-08-27_trajectory_id_1.png"
       }
     ]
   },
@@ -37,12 +37,12 @@ const EXPERIMENTS_DATA = [
     "total_frames": 864000,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/2-09092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/2-09092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/2-09092026SoloQueen/SoloQueenExperiment2_Outputs_Merged/SoloQueenExperiment2_Outputs/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/2-09092026SoloQueen/SoloQueenExperiment2_Outputs_Merged/SoloQueenExperiment2_Outputs/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/2-09092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/2-09092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/2-09092026SoloQueen/SoloQueenExperiment2_Outputs_Merged/SoloQueenExperiment2_Outputs/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/2-09092026SoloQueen/SoloQueenExperiment2_Outputs_Merged/SoloQueenExperiment2_Outputs/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
@@ -69,12 +69,12 @@ const EXPERIMENTS_DATA = [
     "total_frames": 953970,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/3-18092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/3-18092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/3-18092026SoloQueen/SoloQueenExperiment3_Outputs_Merged/SoloQueenExperiment3_Outputs/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/3-18092026SoloQueen/SoloQueenExperiment3_Outputs_Merged/SoloQueenExperiment3_Outputs/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/3-18092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/3-18092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/3-18092026SoloQueen/SoloQueenExperiment3_Outputs_Merged/SoloQueenExperiment3_Outputs/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/3-18092026SoloQueen/SoloQueenExperiment3_Outputs_Merged/SoloQueenExperiment3_Outputs/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
@@ -101,12 +101,12 @@ const EXPERIMENTS_DATA = [
     "total_frames": 918000,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/4-22092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/4-22092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/4-22092026SoloQueen/SoloQueenExperiment4_Outputs_Merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/4-22092026SoloQueen/SoloQueenExperiment4_Outputs_Merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/4-22092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/4-22092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/4-22092026SoloQueen/SoloQueenExperiment4_Outputs_Merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/4-22092026SoloQueen/SoloQueenExperiment4_Outputs_Merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
@@ -133,12 +133,12 @@ const EXPERIMENTS_DATA = [
     "total_frames": 863940,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/5-23092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/5-23092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/5-23092026SoloQueen/SoloQueenExperiment5_Outputs_Merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/5-23092026SoloQueen/SoloQueenExperiment5_Outputs_Merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/5-23092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/5-23092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/5-23092026SoloQueen/SoloQueenExperiment5_Outputs_Merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/5-23092026SoloQueen/SoloQueenExperiment5_Outputs_Merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
@@ -165,12 +165,12 @@ const EXPERIMENTS_DATA = [
     "total_frames": 856500,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/6-25092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/6-25092026SoloQueen/merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/6-25092026SoloQueen/SoloQueenExperiment6_Outputs_Merged/merged_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/6-25092026SoloQueen/SoloQueenExperiment6_Outputs_Merged/merged_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/6-25092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/6-25092026SoloQueen/merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/6-25092026SoloQueen/SoloQueenExperiment6_Outputs_Merged/merged_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/6-25092026SoloQueen/SoloQueenExperiment6_Outputs_Merged/merged_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
@@ -197,19 +197,19 @@ const EXPERIMENTS_DATA = [
     "total_frames": 954450,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/7-28092026SoloQueen/2026-10-01_output/2026-10-01_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/7-28092026SoloQueen/2026-10-01_output/2026-10-01_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/7-28092026SoloQueen/SoloQueenExperiment7_Outputs/2026-10-01_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/7-28092026SoloQueen/SoloQueenExperiment7_Outputs/2026-10-01_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/7-28092026SoloQueen/2026-10-01_output/2026-10-01_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/7-28092026SoloQueen/2026-10-01_output/2026-10-01_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/7-28092026SoloQueen/SoloQueenExperiment7_Outputs/2026-10-01_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/7-28092026SoloQueen/SoloQueenExperiment7_Outputs/2026-10-01_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
       {
         "filename": "2026-10-01_trajectory_id_1.png",
         "label": "Queen Trajectory Map",
-        "path": "Experiments/SoloQueen/7-28092026SoloQueen/2026-10-01_output/2026-10-01_trajectory_id_1.png"
+        "path": "Experiments/SoloQueen/7-28092026SoloQueen/SoloQueenExperiment7_Outputs/2026-10-01_trajectory_id_1.png"
       }
     ]
   },
@@ -224,19 +224,19 @@ const EXPERIMENTS_DATA = [
     "total_frames": 864000,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/8-29092026SoloQueen/soloqueen8_output/soloqueen8_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/8-29092026SoloQueen/soloqueen8_output/soloqueen8_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/8-29092026SoloQueen/SoloQueenExperiment8_Outputs/soloqueen8_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/8-29092026SoloQueen/SoloQueenExperiment8_Outputs/soloqueen8_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/8-29092026SoloQueen/soloqueen8_output/soloqueen8_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/8-29092026SoloQueen/soloqueen8_output/soloqueen8_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/8-29092026SoloQueen/SoloQueenExperiment8_Outputs/soloqueen8_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/8-29092026SoloQueen/SoloQueenExperiment8_Outputs/soloqueen8_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
       {
         "filename": "soloqueen8_trajectory_id_1.png",
         "label": "Queen Trajectory Map",
-        "path": "Experiments/SoloQueen/8-29092026SoloQueen/soloqueen8_output/soloqueen8_trajectory_id_1.png"
+        "path": "Experiments/SoloQueen/8-29092026SoloQueen/SoloQueenExperiment8_Outputs/soloqueen8_trajectory_id_1.png"
       }
     ]
   },
@@ -251,19 +251,19 @@ const EXPERIMENTS_DATA = [
     "total_frames": 864000,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/9-02102026SoloQueen/2026-10-03_output/2026-10-03_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/9-02102026SoloQueen/2026-10-03_output/2026-10-03_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/9-02102026SoloQueen/SoloQueenExperiment9_Outputs/2026-10-03_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/9-02102026SoloQueen/SoloQueenExperiment9_Outputs/2026-10-03_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/9-02102026SoloQueen/2026-10-03_output/2026-10-03_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/9-02102026SoloQueen/2026-10-03_output/2026-10-03_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/9-02102026SoloQueen/SoloQueenExperiment9_Outputs/2026-10-03_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/9-02102026SoloQueen/SoloQueenExperiment9_Outputs/2026-10-03_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
       {
         "filename": "2026-10-03_trajectory_id_1.png",
         "label": "Queen Trajectory Map",
-        "path": "Experiments/SoloQueen/9-02102026SoloQueen/2026-10-03_output/2026-10-03_trajectory_id_1.png"
+        "path": "Experiments/SoloQueen/9-02102026SoloQueen/SoloQueenExperiment9_Outputs/2026-10-03_trajectory_id_1.png"
       }
     ]
   },
@@ -278,19 +278,19 @@ const EXPERIMENTS_DATA = [
     "total_frames": 864000,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/10-06102026SoloQueen/2026-10-06_output/2026-10-06_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/10-06102026SoloQueen/2026-10-06_output/2026-10-06_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/10-06102026SoloQueen/SoloQueenExperiment10_Outputs/2026-10-06_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/10-06102026SoloQueen/SoloQueenExperiment10_Outputs/2026-10-06_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/10-06102026SoloQueen/2026-10-06_output/2026-10-06_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/10-06102026SoloQueen/2026-10-06_output/2026-10-06_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/10-06102026SoloQueen/SoloQueenExperiment10_Outputs/2026-10-06_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/10-06102026SoloQueen/SoloQueenExperiment10_Outputs/2026-10-06_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
       {
         "filename": "2026-10-06_trajectory_id_1.png",
         "label": "Queen Trajectory Map",
-        "path": "Experiments/SoloQueen/10-06102026SoloQueen/2026-10-06_output/2026-10-06_trajectory_id_1.png"
+        "path": "Experiments/SoloQueen/10-06102026SoloQueen/SoloQueenExperiment10_Outputs/2026-10-06_trajectory_id_1.png"
       }
     ]
   },
@@ -305,19 +305,19 @@ const EXPERIMENTS_DATA = [
     "total_frames": 864000,
     "plots": {
       "filtered": {
-        "analysis": "Experiments/SoloQueen/11-09102026SoloQueen/2026-10-12_output/2026-10-12_analysis_output/plots/filtered/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/11-09102026SoloQueen/2026-10-12_output/2026-10-12_analysis_output/plots/filtered/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/11-09102026SoloQueen/SoloQueenExperiment11_Outputs/2026-10-12_analysis_output/plots/filtered/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/11-09102026SoloQueen/SoloQueenExperiment11_Outputs/2026-10-12_analysis_output/plots/filtered/ID_1_heatmap.png"
       },
       "raw": {
-        "analysis": "Experiments/SoloQueen/11-09102026SoloQueen/2026-10-12_output/2026-10-12_analysis_output/plots/raw/ID_1_analysis_plots.png",
-        "heatmap": "Experiments/SoloQueen/11-09102026SoloQueen/2026-10-12_output/2026-10-12_analysis_output/plots/raw/ID_1_heatmap.png"
+        "analysis": "Experiments/SoloQueen/11-09102026SoloQueen/SoloQueenExperiment11_Outputs/2026-10-12_analysis_output/plots/raw/ID_1_analysis_plots.png",
+        "heatmap": "Experiments/SoloQueen/11-09102026SoloQueen/SoloQueenExperiment11_Outputs/2026-10-12_analysis_output/plots/raw/ID_1_heatmap.png"
       }
     },
     "trajectories": [
       {
         "filename": "2026-10-12_trajectory_id_1.png",
         "label": "Queen Trajectory Map",
-        "path": "Experiments/SoloQueen/11-09102026SoloQueen/2026-10-12_output/2026-10-12_trajectory_id_1.png"
+        "path": "Experiments/SoloQueen/11-09102026SoloQueen/SoloQueenExperiment11_Outputs/2026-10-12_trajectory_id_1.png"
       }
     ]
   }
